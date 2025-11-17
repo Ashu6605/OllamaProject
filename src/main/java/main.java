@@ -27,6 +27,7 @@ public class main {
         names.add("StepUp");
         names.add("AndLearn");
         names.add("samplename");
+//        jdfhrgh
 
        String propmt = "given the following data, give me names with less than 5 characters, Data - " + String.join(", ", names);
 

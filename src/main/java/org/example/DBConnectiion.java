@@ -28,7 +28,7 @@ public class DBConnectiion {
                 System.out.println(rs.getString("mobile_number")+" ");
 
                 conn.commit();
-
+//sdkjfhskfhe
             }
 
             // Do something with the Connection

@@ -12,7 +12,7 @@ public class Main {
         GenerateContentResponse response =
                 client.models.generateContent(
                         "gemini-2.5-flash",
-                        "Give me the top five bowlers based on wickets in international cricket history.",
+                        "Give me the top five bowlers based on wickets in  vinternational cricket history!!!!!",
                         null);
 
         System.out.println(response.text());
